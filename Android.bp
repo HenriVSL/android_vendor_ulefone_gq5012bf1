@@ -27,86 +27,6 @@ android_app_import {
 }
 
 android_app_import {
-    name: "YftBarometer",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftBarometer/YftBarometer.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
-    name: "YftMiniScreen",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftMiniScreen/YftMiniScreen.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
-    name: "YftOutdoorLightUlefone",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftOutdoorLightUlefone/YftOutdoorLightUlefone.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
-    name: "YftRedBlueLight",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftRedBlueLight/YftRedBlueLight.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
-    name: "YftSensorCalibration",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftSensorCalibration/YftSensorCalibration.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
-    name: "YftStepRecord",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftStepRecord/YftStepRecord.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
-    name: "YftSuperScreen",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftSuperScreen/YftSuperScreen.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
-    name: "YftTorch",
-    owner: "ulefone",
-    apk: "proprietary/system/app/YftTorch/YftTorch.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-}
-
-android_app_import {
     name: "ImsServiceEntitlement",
     owner: "ulefone",
     apk: "proprietary/product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk",
@@ -116,131 +36,6 @@ android_app_import {
     },
     privileged: true,
     product_specific: true,
-}
-
-android_app_import {
-    name: "ATMWifiMeta",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/ATMWifiMeta/ATMWifiMeta.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "Camera",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/Camera/Camera.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "Gallery2Drm",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/MtkGallery2/galleryfeature/Gallery2Drm/Gallery2Drm.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    relative_install_path: "MtkGallery2/galleryfeature/Gallery2Drm",
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "OP08Ims",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/OP08Ims/OP08Ims.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "OP12Ims",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/OP12Ims/OP12Ims.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "YGPS",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/YGPS/YGPS.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "YftFmRadio",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/YftFmRadio/YftFmRadio.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "mediatek-res",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/app/mediatek-res/mediatek-res.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "ImsService",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/priv-app/ImsService/ImsService.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "Nfc_st",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/priv-app/Nfc_st/Nfc_st.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    system_ext_specific: true,
-}
-
-android_app_import {
-    name: "OP12ImsPco",
-    owner: "ulefone",
-    apk: "proprietary/system_ext/priv-app/OP12ImsPco/OP12ImsPco.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    system_ext_specific: true,
 }
 
 prebuilt_etc_xml {
@@ -2917,4 +2712,12 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/s5kjn1main2_mipi_raw_IdxMgr.so",
     symlink_target: "/vendor/lib64/mt6878/s5kjn1main2_mipi_raw_IdxMgr.so",
+}
+
+// Not generated: the raw stock APK for device/ulefone/gq5012bf1/thermovue, which
+// repacks it as ThermoVue. setup-makefiles.py does not emit this filegroup; keep it
+// when regenerating (Soong bootstrap fails without it).
+filegroup {
+    name: "M170infisens-apk",
+    srcs: ["proprietary/system/app/M170infisens/M170infisens.apk"],
 }
