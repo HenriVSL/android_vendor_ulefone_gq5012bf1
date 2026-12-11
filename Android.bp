@@ -2714,9 +2714,7 @@ install_symlink {
     symlink_target: "/vendor/lib64/mt6878/s5kjn1main2_mipi_raw_IdxMgr.so",
 }
 
-// Not generated: the raw stock APK for device/ulefone/gq5012bf1/thermovue, which
-// repacks it as ThermoVue. setup-makefiles.py does not emit this filegroup; keep it
-// when regenerating (Soong bootstrap fails without it).
+// Input of device/ulefone/gq5012bf1/thermovue, which repacks it as ThermoVue.
 filegroup {
     name: "M170infisens-apk",
     srcs: ["proprietary/system/app/M170infisens/M170infisens.apk"],
